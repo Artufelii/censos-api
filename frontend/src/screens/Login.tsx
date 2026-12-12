@@ -17,8 +17,8 @@ export function Login(): ReactElement {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
   const [data, setData] = useState<Login>({
-    username: '',
-    password: ''
+    username: 'Arturo',
+    password: 'admin123456'
   })
 
   const login = async (data: Login): Promise<LoginResponse> => {
@@ -66,9 +66,10 @@ export function Login(): ReactElement {
     <div className="login-container">
       <form onSubmit={onSubmit} className="login-form">
         <h1>Sistema de Censos</h1>
-        <input name="username" type="text" placeholder="Usuario" onChange={onChange} />
-        <input name="password" type="password" placeholder="Contraseña" onChange={onChange} />
+        <input name="username" type="text" placeholder="Usuario" value={data.username} onChange={onChange} autoComplete="username" />
+        <input name="password" type="password" placeholder="Contraseña" value={data.password} onChange={onChange} autoComplete="current-password" />
         <button type="submit" className={loading ? 'disabled' : undefined}>{loading ? '...Cargando' : 'Sign In'}</button>
+        <p className="demo-note">Demo: <b>Arturo</b> / <b>admin123456</b></p>
         <p>{'' !== error ? error : ''}</p>
       </form>
     </div>

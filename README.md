@@ -2,7 +2,8 @@
 
 Business census and registry system for Coacalco City, Mexico. A Rust API built with Rocket that also serves the React single-page app.
 
-**Live demo:** [arturoalvarez.servehalflife.com:8084](http://arturoalvarez.servehalflife.com:8084/)
+**Live demo:** [censos.arturoalvarez.website](https://censos.arturoalvarez.website/)  
+**Demo access:** `Arturo` / `admin123456`
 
 ## Stack
 

@@ -10,14 +10,23 @@
 
 .login-form {
   width: 400px;
-  height: 270px;
+  height: auto;
+  min-height: 270px;
   border: 1px solid #000;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 12px;
   padding: 30px;
   background-color: #fff;
   box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
+}
+
+.login-form .demo-note {
+  margin: 0;
+  font-size: 13px;
+  color: #444;
+  text-align: center;
 }
 
 .login-form input {
