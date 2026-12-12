@@ -65,7 +65,7 @@ Requirements: Rust, MySQL and Node.js 18+.
    MYSQL_URL=mysql://user:password@localhost:3306/censos
    ```
 
-3. Build the frontend:
+3. Build the frontend (optional: `frontend/dist` is versioned, so a clean clone already has it):
 
    ```bash
    cd frontend
