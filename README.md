@@ -1,6 +1,6 @@
 # Censos API
 
-Business census and registry system for Coacalco City, Mexico. A Rust API built with Rocket that also serves the React single-page app.
+Business census and registry system for Coacalco City, Mexico. It was used to register roughly 3,500 businesses in the municipal census. A Rust API built with Rocket that also serves the React single-page app.
 
 **Live demo:** [censos.arturoalvarez.website](https://censos.arturoalvarez.website/)  
 **Demo access:** `Arturo` / `admin123456`
